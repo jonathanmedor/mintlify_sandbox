@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Just for Fun",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
@@ -10,16 +10,6 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      },
-      "led-bottle-cap-build-guide"
-    ],
     "global": {
       "anchors": [
         {
@@ -33,7 +23,15 @@
           "icon": "newspaper"
         }
       ]
-    }
+    },
+    "groups": [
+      {
+        "group": "LED Bottle Cap",
+        "pages": [
+          "led-bottle-cap-build-guide"
+        ]
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
