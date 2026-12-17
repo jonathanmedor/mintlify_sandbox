@@ -17,7 +17,8 @@
           "index",
           "quickstart"
         ]
-      }
+      },
+      "led-bottle-cap-build-guide"
     ],
     "global": {
       "anchors": [
