@@ -43,7 +43,9 @@ Before printing a full cap, print **`bambu_3mf_plates/Thread_Test_Rings_All3.3mf
 | **2 Notches** | `28 mm PCO 1881` (GME 32.04, 1-start) | **Smartwater**, Dasani, Fiji, Coca-Cola, seltzer, 1L bottles | `*_PCO1881_28mm` |
 | **3 Notches** | `29/25` (GME 30.26, 3-start) | Newer ultra-lightweight still water bottles (some Poland Spring / Kirkland) | `*_StillWater_29_25` |
 
-> [!TIP] If the test ring feels slightly tight or loose on your specific bottle, adjust `FDM_THREAD_CLEARANCE` (default `0.45 mm`) at the top of [generate_caps.py](./generate_caps.py) or apply ±0.05 mm **X-Y Hole Compensation** in Bambu Studio!
+<Tip>
+  If the test ring feels slightly tight or loose on your specific bottle, adjust `FDM_THREAD_CLEARANCE` (default `0.45 mm`) at the top of `generate_caps.py` or apply ±0.05 mm **X-Y Hole Compensation** in Bambu Studio!
+</Tip>
 
 ---
 
@@ -60,10 +62,12 @@ Before printing a full cap, print **`bambu_3mf_plates/Thread_Test_Rings_All3.3mf
 | **2–3** | **Current-Limiting Resistors** (1/8W or 1/4W) | **Blue/Green/White/Pink LEDs**: `68 Ω – 100 Ω` each · **Red/Yellow/Orange LEDs**: `150 Ω – 220 Ω` each | \$0.05 ea |
 | — | **Hookup Wire** | 28–30 AWG flexible silicone wire | — |
 
-> [!CAUTION] **Critical LiPo Charging Current Safety Note:** Many generic TP4056/TP4057 USB-C charger boards ship set to **1000 mA (1A)** charge current, which is **too high** (>1C) for a small 150–250 mAh LiPo pouch cell. Always either:
->
-> 1. Order a **low-current 100–200 mA USB-C LiPo charger** (e.g., 100 mA/200 mA TP4054/TP4057 mini board or Adafruit Micro-LiPo USB-C), **OR**
-> 2. Replace the board's `Rprog` SMD resistor with **`6.8 kΩ – 10 kΩ`** (sets safe charge current to ~120–175 mA). Always buy a LiPo cell that includes the tiny Kapton-taped **protection PCB (PCM/BMS)** on its leads.
+<Warning>
+  **Critical LiPo Charging Current Safety Note:** Many generic TP4056/TP4057 USB-C charger boards ship set to **1000 mA (1A)** charge current, which is **too high** (>1C) for a small 150–250 mAh LiPo pouch cell. Always either:
+
+  1. Order a **low-current 100–200 mA USB-C LiPo charger** (e.g., 100 mA/200 mA TP4054/TP4057 mini board or Adafruit Micro-LiPo USB-C), **OR**
+  2. Replace the board's `Rprog` SMD resistor with **`6.8 kΩ – 10 kΩ`** (sets safe charge current to ~120–175 mA). Always buy a LiPo cell that includes the tiny Kapton-taped **protection PCB (PCM/BMS)** on its leads.
+</Warning>
 
 ### Variant B: Ultra-Slim CR2032 (`CR2032_Slim`)
 
@@ -110,7 +114,7 @@ _Switch pinout tip:_ On a standard 6-pin `8×8 mm` DPDT latching switch (2 rows 
 
 ## 5. Bambu Lab A1 Print Settings (Bambu Studio)
 
-All `.3mf` plates in [bambu_3mf_plates](./bambu_3mf_plates) are pre-oriented flat on the build plate for **zero supports**.
+All `.3mf` plates in `bambu_3mf_plates` are pre-oriented flat on the build plate for **zero supports**.
 
 | Setting | Recommended Value (Bambu Lab A1, 0.4 mm Nozzle) | Why |
 | :-- | :-- | :-- |
@@ -139,4 +143,6 @@ All `.3mf` plates in [bambu_3mf_plates](./bambu_3mf_plates) are pre-oriented fla
    - Screw `03_Diffuser_Lid` onto `01_Cap_Body` (~¾ turn until snug) — the button socket naturally aligns over the `8×8 mm` switch stem. Click to test!
 6. **Optional Bottle Rim Seal**: If using the cap on a water-filled bottle that may tip sideways, salvage the thin foam/PE liner disc from an original bottle cap (punch a `Ø6 mm` center hole for the LED dome) or drop in a `22 × 1.5 mm` food-grade silicone O-ring against the underside sealing ceiling.
 
-> [!NOTE] **Food-Safety Reminder:** Standard FDM 3D-printed parts have microscopic layer lines that are not dishwasher-safe or long-term food-safe. For decorative glowing bottles, camping lanterns, parties, or non-drinking water, PETG/PLA works great directly; if you intend to drink from the bottle regularly, seal the underside with a **food-safe FDA-compliant epoxy/silicone coating** or dedicate one glowing bottle strictly as a lantern.
+<Note>
+  **Food-Safety Reminder:** Standard FDM 3D-printed parts have microscopic layer lines that are not dishwasher-safe or long-term food-safe. For decorative glowing bottles, camping lanterns, parties, or non-drinking water, PETG/PLA works great directly; if you intend to drink from the bottle regularly, seal the underside with a **food-safe FDA-compliant epoxy/silicone coating** or dedicate one glowing bottle strictly as a lantern.
+</Note>
